@@ -1,4 +1,4 @@
-# **Ciclo de vida dirigido por modelos**
+# ****Ciclo de vida dirigido por modelos****
 
 Este ciclo de vida es similar al ciclo de vida tradicional, se identifican las mismas fases. Una de las mayores diferencias
 está en el tipo de los artefactos que se crean durante el proceso de desarrollo. Los artefactos son modelos formales, es decir, modelos que 
@@ -12,6 +12,6 @@ MDD identifica distintos tipos de modelos:
 
 En el proceso de desarrollo de software tradicional la transformacion del modelo a codigo es hecho con intervencion humana.  Muchas herramientas pueden generar codigo a partir del modelo.   Las transformaciones MDD son siempre ejecutadas por herramientas
 
-
+Aqui va una imagen
 
 
