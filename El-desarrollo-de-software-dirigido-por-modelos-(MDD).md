@@ -19,7 +19,7 @@ Las transformaciones MDD son siempre ejecutadas por herramientas, la propuesta q
 
 En la Figura que se muestra a continuación se puede visualizar los pasos principales en el MDD.
 
-![Imagen2](https://imgur.com/a/64sMlyF)
+![Imagen2](https://drive.google.com/file/d/1BVozqPMHoir9ErSSeGClYJF7zlRdO7st/view?usp=sharing)
 
 ## Orígenes de MDD
 
