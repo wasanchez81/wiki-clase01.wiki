@@ -13,13 +13,13 @@ pueden ser comprendidos por una computadora. (MDD: Model Driven software Develop
 
 En el proceso de desarrollo de software tradicional la transformacion del modelo a codigo es hecho con intervencion humana.  Muchas herramientas pueden generar codigo a partir del modelo.   Las transformaciones MDD son siempre ejecutadas por herramientas, En la Figura 1 se muestra gráficamente el ciclo de vida del desarrollo de software dirigido por modelos.
 
-![Imagen1](imagen1_MDD.png)
+![Imagen1](https://github.com/wasanchez81/wiki-clase01/blob/main/imagen1_MDD.png)
 
 Las transformaciones MDD son siempre ejecutadas por herramientas, la propuesta que propone MDD es que las transformaciones entre modelos (por ejemplo, de un PIM a PSMs) sean automatizadas 
 
 En la Figura que se muestra a continuación se puede visualizar los pasos principales en el MDD.
 
-![Imagen2](imagen2_MDD.png)
+![Imagen2](https://github.com/wasanchez81/wiki-clase01/blob/main/imagen2_MDD.png)
 
 
 ## Orígenes de MDD
